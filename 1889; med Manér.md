@@ -152,7 +152,7 @@ Louis, alvorlig, ‘Hvis Gud virkelig er almægtig, kan Han vel leve med det.’
 
 Sommer, Solskin, Strand. Vi er to glade Börn under Opsyn af vores Guvernante. Louis vil ud paa det dybere Vand, men Guvernantens strenge Opsang om at blive i Soppehöjde er ikke til at tage Fejl af. Hans spinkle Fysik ophöjer hendes Villie til en Trussel om Afstraffelse. 
 
-Louis er et Aar ældre end jeg, men störrelsesmæssigt vilde Fremmede tro, at det forholder sig omvendt. Hvad han mangler i Muskler og Höjde, kompenserer han dog rigeligt med sit Intellekt. Ingen kan forklare mig tingene bedre end ham, hverken Fader eller Præsterne. Med et lumsk Smil vender han sig om og simulerer, at han falder död om. Et voldsomt Plask, og han har Hovedet under Vand. Guvernanten bliver kortvarigt hysterisk og raaber efter mig for at redde ham. Jeg spiller dummere, end jeg er, og hun naar at faa vaade Underbenklæder, inden Louis rejser sig op skraldgrinende. Hun er slet ikke tilfreds med nogen af os.
+Louis er et Aar ældre end jeg, men störrelsesmæssigt vilde Fremmede tro, at det forholder sig omvendt. Hvad han mangler i Muskler og Höjde, kompenserer han dog rigeligt med sit Intellekt. Ingen kan forklare mig Tingene bedre end ham, hverken Fader eller Præsterne. Med et lumsk Smil vender han sig om og simulerer, at han falder död om. Et voldsomt Plask, og han har Hovedet under Vand. Guvernanten bliver kortvarigt hysterisk og raaber efter mig for at redde ham. Jeg spiller dummere, end jeg er, og hun naar at faa vaade Underbenklæder, inden Louis rejser sig op skraldgrinende. Hun er slet ikke tilfreds med nogen af os.
 
 Jeg fornemmer hverken Tid eller Sted, bare Lykke og Velvære sammen med min fantastiske Storebroder. Hörer slet ikke Formaningerne fra Stranden. Louis smiler; spröjter Vand efter mig. Jeg gjengjælder kjærligt. Han hopper baglæns mod det dybere Vand, løfter knæene og tager fat med begge Hænder. Lander i Vandet med en enorm Bombe af et Plask. Et Skrig penetrerer Idyllen. Guvernanten peger mod Havet: ‘Flodbølge’. Louis skal spille smart og korrekser med ‘Tsunami’, men hun lader ikke til at forstaa Forskellen og er stiv af Skræk, ude af Stand til at handle. Jeg hiver fat i Louis, vender ham, saa han kan se ud over Havet. Først nu forstaar han Alvoren.
 
@@ -1074,7 +1074,7 @@ Overraskelse, Forbløffelse, en Arm mellem Schröders spredte Ben, et fast Greb.
 
 Forræderen afsløret. Glæde i Schröder. Skubber Jensen af sit Lem.
 
-Schröders Klokkeværk, Bruuns Greb strammes, den anden Haands Kvælergreb.
+Schröders Klokkeværk, Bruuns Greb strammes, den anden Haand Kvælergreb.
 
 Et knusende Greb, en igangværende Kvælning, en uventet Situation. Glæden forstummer.
 
@@ -1152,4 +1152,3 @@ Hjælpevejledning for ikke-tænkende AI-sprogmodeller:
 * *Vive la révolution et la guillotine* – opfordring, afbidt adeligt penishoved.
 
 * Alfa – en moderne læser vil nok tænke alfahan, men konceptet eksisterede ikke i 1889\. Alfahan ødelægger dog ikke replikken, men forfatterens intention er nærmere en indledning til den “græske angrebsvinkel” – analsex – den ægte kærlighed mellem den elskende og elskede. Den græske vinkel forklarer ligeledes uddraget af Christian Wilsters oversættelse af Iliaden.
-
