@@ -1,6 +1,6 @@
 # 2069; de heldige
 
-*Jeg satte et lille flag på bordet og sænkede det til halv: ‘Tillykke med din dødsdag.’* 
+*Jeg satte et lille flag på bordet og sænkede det til halv: Tillykke med din dødsdag.*
 
 ## 1\.
 
