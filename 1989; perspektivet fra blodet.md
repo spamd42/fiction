@@ -36,7 +36,7 @@ Han lød som på randen til gråd: ‘Jeg ved det ikke; det føltes, som om en f
 
 Jeg følte mig straks ugæstfri. Naturligvis var episoden værre for ham. Jeg var jo hjemme i vante omgivelser, lettere beruset og liderlig som bare fanden.
 
-Han brød nu helt ud i gråd: ‘Jeg har slet ikke været mig selv siden 2.g. Ved slet ikke, hvad jeg laver på medicinstudiet.’
+Han brød nu helt ud i gråd: ‘Jeg har slet ikke været mig selv siden 2\. g. Ved slet ikke, hvad jeg laver på medicinstudiet.’
 
 Jeg forstod, hvad han sagde. Jeg havde ligeledes udskiftet min drøm om at blive politimand med advokat, men det var allerede i syvende. Ikke at jeg havde karaktererne dengang, men pludselig var alting nemmere.
 
