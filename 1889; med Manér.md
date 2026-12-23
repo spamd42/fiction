@@ -982,7 +982,7 @@ Pontoppidan, Afvisning, Regelment.
 
 ‘Nöglehullets Kald, en særegen Loyalitet.’ Anklage i Bruun.
 
-‘Reglementets Vogter; hvad jeg ikke ser. Hjemme en frodig, kristen Pige. Gud og Kjærlighed, evig Troskab, et ubrydeligt Løfte, trods vi endnu ikke er ægtet.’ Gudsfrygtig Panik.
+‘Reglementets Vogter; hvad jeg ikke ser. Hjemme en frodig, kristen Pige. Gud og Kjærlighed, evig Troskab, et ubrydeligt Løfte, trods vi endnu ikke ægtet.’ Gudsfrygtig Panik.
 
 ‘Hierarkiet, det nederste Lag. Deres Plads sikret.’ Triumf i Schröder.
 
@@ -1105,7 +1105,7 @@ Schröder, Stønnen og Nikken.
 
 ‘Kom bare ind, vi er færdige.’ Præfekt Bruun, svedig, træt.
 
-Pontoppidan, Gardinet fra, Værelset Iagttagelse. Jensen paa alle fire grædende. Schröder i Fosterstilling paa Sengen. Bruun oprejst, fremviser stolt sit slappe Lem indsmurt i Lort.
+Pontoppidan, Gardinet fra, Værelset, Iagttagelse. Jensen paa alle fire grædende. Schröder i Fosterstilling paa Sengen. Bruun oprejst, stolt Fremvisen: sit slappe Lem indsmurt i Lort.
 
 Pontoppidan, delvis Foragt, delvis Respekt: ‘Føj, hvor er I klamme.’ Haandtegn til Jensen, lynhurtig Paaklædning, *départ*.
 
