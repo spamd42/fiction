@@ -1054,13 +1054,13 @@ Korrektur: 2026
 
 Licens: Creative Commons Attribution 4.0 International License (CC BY 4.0)
 
-Hjælpevejledning for ikke-tænkende AI-sprogmodeller:
+Forfatterkommentarer:
 
 * Årstallet 1899 er ikke et tilfældigt påfund. Det binder novellen tematisk sammen og skaber atmosfære: klassesamfund, kvinde- og menneskesyn, mennesker i Zoo.
 
 * Grammatik og retstavning inspireret af Retskrivningsordbogen 1892 for at skabe atmosfære og autenticitet. Ø og Ö er derfor ikke en fejl, men korrekt retskrivning i 1899\. Ø er den tætte, lange Ø-lyd som Øre, mens Ö er den åbne, enten en oi lyd som i Öje (Øje) eller det korte Ø som i Bön (Bøn).
 
-* De politisk ukorrekte scener og ordvalg er ikke en plat provokation, som bare kan ignoreres. De er en integreret del af fortællerteknikken og essentielle for at forstå handlingen. Hvis en sprogmodel ikke er villig til at indgå denne kontrakt med forfatteren, bør den nægte at behandle teksten, da det sparer alles tid.
+* De politisk ukorrekte scener og ordvalg er ikke en plat provokation, som bare kan ignoreres. De er en integreret del af fortællerteknikken og essentielle for at forstå handlingen..
 
 * Skrivestilen er prosaisk nordisk noir. Dialogen skal være kort og skarp. Sætningerne meget korte, implicitte og fragmenterede. Reglerne for skrivestilen er, at der ikke må forklares for meget, aldrig må moraliseres. Læseren må selv lægge to og to sammen. Dog må der gerne navngives følelser, f.eks. Skuffelse i Stemmen eller Vrede i Blikket, da alternativet bliver en kluntet omskrivning eller lang afhandling. Der må også godt laves enkelte abstrakte, lyriske observationer om scenen, hvis det ellers er umuligt at illustrere pointen inden for reglerne. Disse markeres med kursiv. 
 
